@@ -1,0 +1,121 @@
+/* Import fonts */
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&family=Varela+Round&display=swap');
+
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base styles */
+body {
+  background-color: antiquewhite;
+  font-family: 'Varela Round', sans-serif; /* Default font */
+  color: white;
+}
+
+/* Navbar */
+nav {
+  font-family: 'Ubuntu', sans-serif;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  height: 50px;
+  background-color: black;
+  color: white;
+  padding: 0 10px;
+}
+
+nav ul li {
+  padding: 0 12px;
+  cursor: pointer;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  font-weight: bolder;
+  font-size: 1.3rem;
+}
+
+.brand img {
+  width: 44px;
+  margin-right: 8px;
+}
+
+/* Main Container */
+.container {
+  min-height: 75vh;
+  width: 80%;
+  margin: 23px auto;
+  padding: 34px;
+  display: flex;
+  background: black url('bg.jpeg') center/cover no-repeat;
+  border-radius: 12px; /* added rounded corners */
+  flex-direction: column;
+}
+
+/* Bottom Player */
+.bottom {
+  position: sticky;
+  bottom: 0;
+  height: 100px;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#progress {
+  width: 80vw;
+  cursor: pointer;
+}
+
+/* Song List */
+.songItem {
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 30%;
+  margin: 12px 0;
+  padding: 0 15px;
+  background-color: white;
+  color: black;
+  border-radius: 34px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.songItem:hover {
+  transform: scale(1.02); /* subtle hover effect */
+}
+
+.songItem img {
+  width: 43px;
+  border-radius: 50%;
+}
+
+/* Timestamp */
+.timestamp {
+  margin: 0 15px;
+  font-size: 0.9rem;
+}
+
+/* Play Button */
+.playBtn i {
+  font-size: 28px; /* optimized size for better balance */
+  color: black;
+  cursor: pointer;
+  transition: color 0.2s ease-in-out, transform 0.2s ease;
+}
+
+.playBtn i:hover {
+  color: #1db954; /* Spotify green on hover */
+  transform: scale(1.2);
+}
